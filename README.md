@@ -93,7 +93,7 @@ Based on the dashboard results through September 15, 2026:
 
 ## Dashboard Preview
 
-![Decathlon Retail Performance Dashboard](Dashboard%20Screenshots/Decathlon%20Dashboard%20Screenshot.PNG)
+![Decathlon Retail Performance Dashboard](Dashboard%20Screenshots/Decothlon%20Dashboard%20Screenshot.PNG)
 
 ## Project Resources
 
